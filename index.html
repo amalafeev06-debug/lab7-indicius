@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Indicius — студия цифрового дизайна, брендинга и разработки современных веб-интерфейсов.">
+    <meta name="keywords" content="Indicius, веб-дизайн, брендинг, UI/UX, разработка сайтов">
+    <title>Indicius — Digital Design Studio</title>
+
+    <!-- Фавикон -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://w3.org' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23111111'/><circle cx='50' cy='50' r='22' fill='%23ff4d00'/></svg>">
+
+    <!-- Подключение шрифтов Google Fonts и иконок Font Awesome -->
+    <script>
+        document.write('<link rel="stylesheet" href="' + 'https:' + '//://googleapis.com">');
+        document.write('<link rel="stylesheet" href="' + 'https:' + '//cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">');
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">INDICIUS<span>.</span></a>
+            <nav class="nav">
+                <a href="#work">Проекты</a>
+                <a href="#services">Услуги</a>
+                <a href="#about">О студии</a>
+                <a href="#contact" class="nav-cta">Связаться</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <main>
+        <section class="hero">
+            <div class="container">
+                <p class="hero-tag">ЦИФРОВОЙ ДИЗАЙН И РАЗРАБОТКА</p>
+                <h1>Создаём выразительные бренды и цифровые продукты<span>.</span></h1>
+                <p class="hero-desc">Мы объединяем стратегию, минималистичный UI/UX-дизайн и чистый фронтенд-код, чтобы помогать технологическим компаниям выделяться.</p>
+                <div class="hero-actions">
+                    <a href="#work" class="btn-primary">Смотреть работы</a>
+                    <a href="#services" class="btn-secondary">Наши компетенции</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок проектов (Portfolio Grid) -->
+        <section class="section" id="work">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Избранные проекты</h2>
+                    <span>01 / WORK</span>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-thumb thumb-1">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <div class="project-info">
+                            <span class="category">Веб-платформа • UI/UX</span>
+                            <h3>Fintech Core Dashboard</h3>
+                            <p>Проектирование дизайн-системы и аналитического интерфейса для управления цифровыми активами.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-thumb thumb-2">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <div class="project-info">
+                            <span class="category">Брендинг • Айдентика</span>
+                            <h3>Nordic Architecture Lab</h3>
+                            <p>Визуальная система, типографика и адаптивный корпоративный сайт для архитектурного бюро.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок услуг (Services) -->
+        <section class="section section-dark" id="services">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Направления работы</h2>
+                    <span>02 / SERVICES</span>
+                </div>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <i class="fa-solid fa-pen-nib"></i>
+                        <h3>Бренд-стратегия</h3>
+                        <p>Формирование позиционирования, визуального языка и гайдлайнов для цифровых продуктов.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fa-solid fa-desktop"></i>
+                        <h3>UI/UX Дизайн</h3>
+                        <p>Проектирование удобных пользовательских сценариев, прототипов и адаптивных интерфейсов.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Frontend-разработка</h3>
+                        <p>Семантическая вёрстка на HTML5/CSS3 и интерактивные веб-приложения на JavaScript.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок о студии (About) -->
+        <section class="section" id="about">
+            <div class="container about-box">
+                <div>
+                    <h2>Философия минимализма и точности</h2>
+                    <p>Каждый элемент интерфейса должен решать конкретную задачу пользователя. Мы отказываемся от визуального шума в пользу чёткой модульной сетки, контрастной типографики и высокой скорости загрузки.</p>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <strong>45+</strong>
+                        <span>Запущенных сайтов</span>
+                    </div>
+                    <div class="stat">
+                        <strong>100%</strong>
+                        <span>Адаптивность</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал (Footer) -->
+    <footer class="footer" id="contact">
+        <div class="container footer-inner">
+            <div>
+                <div class="logo">INDICIUS<span>.</span></div>
+                <p>hello@indicius-studio.by • Минск, БГУИР</p>
+            </div>
+            <div class="socials">
+                <a href="#work" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+                <a href="#services" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                <a href="#about" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
